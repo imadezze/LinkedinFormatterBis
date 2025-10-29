@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkedIn Post Formatter</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>LinkedIn Post Formatter</h1>
+            <p>Format your LinkedIn posts with bold, italic, and special characters</p>
+        </header>
+
+        <div class="main-content">
+            <div class="input-section">
+                <h2>Input</h2>
+                <div class="toolbar">
+                    <button id="boldBtn" title="Bold (Select text and click)">
+                        <strong>B</strong>
+                    </button>
+                    <button id="italicBtn" title="Italic (Select text and click)">
+                        <em>I</em>
+                    </button>
+                    <button id="strikeBtn" title="Strikethrough (Select text and click)">
+                        <s>S</s>
+                    </button>
+                    <button id="bulletBtn" title="Add bullet point">• Bullet</button>
+                    <button id="clearBtn" class="secondary">Clear</button>
+                </div>
+                <textarea
+                    id="inputText"
+                    placeholder="Type or paste your LinkedIn post here...&#10;&#10;Select text and use the buttons above to format it."
+                    rows="12"
+                ></textarea>
+            </div>
+
+            <div class="output-section">
+                <h2>Formatted Output</h2>
+                <div class="output-toolbar">
+                    <button id="copyBtn" class="primary">Copy to Clipboard</button>
+                    <span id="copyStatus"></span>
+                </div>
+                <div id="outputText" class="output-box"></div>
+            </div>
+        </div>
+
+        <div class="info-section">
+            <h3>How to use:</h3>
+            <ul>
+                <li>Type or paste your text in the input area</li>
+                <li>Select the text you want to format</li>
+                <li>Click the formatting button (Bold, Italic, or Strikethrough)</li>
+                <li>Copy the formatted output and paste it into LinkedIn</li>
+            </ul>
+        </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
